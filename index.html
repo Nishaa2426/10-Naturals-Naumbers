@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Natural Numbers</title>
+</head>
+<body>
+  <h2>First 10 Natural Numbers</h2>
+  <ul id="numbers"></ul>
+
+  <script>
+    let numbersList = document.getElementById("numbers");
+
+    for (let i = 1; i <= 10; i++) {
+      let li = document.createElement("li");
+      li.textContent = i;
+      numbersList.appendChild(li);
+    }
+  </script>
+</body>
+</html>
